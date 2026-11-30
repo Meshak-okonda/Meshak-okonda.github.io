@@ -1,0 +1,43 @@
+export const projects = [
+  {
+    name: 'Nexora_Eblood',
+    description: '',
+    url: 'https://github.com/Meshak-okonda/Nexora_Eblood',
+    homepage: '',
+    language: 'Divers',
+    stars: 0,
+    forks: 0,
+    isFork: false,
+    archived: false,
+    topics: [],
+    updatedAt: '2025-10-13T22:52:08Z',
+  },
+  {
+    name: 'fleet_management_backend',
+    description: '',
+    url: 'https://github.com/Meshak-okonda/fleet_management_backend',
+    homepage: '',
+    language: 'TypeScript',
+    stars: 0,
+    forks: 0,
+    isFork: false,
+    archived: false,
+    topics: [],
+    updatedAt: '2023-04-19T14:43:13Z',
+  },
+  {
+    name: 'serverless-udacity-project',
+    description: '',
+    url: 'https://github.com/Meshak-okonda/serverless-udacity-project',
+    homepage: '',
+    language: 'TypeScript',
+    stars: 0,
+    forks: 0,
+    isFork: false,
+    archived: false,
+    topics: [],
+    updatedAt: '2022-11-15T20:39:50Z',
+  },
+] as const
+
+export type Project = (typeof projects)[number]
