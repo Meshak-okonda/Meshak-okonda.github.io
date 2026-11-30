@@ -2,29 +2,22 @@
 
 Portfolio public de Méshak Ahoka : développement cloud et full-stack, Odoo, Docker, CI/CD, systèmes et réseaux.
 
-## Contenu
+## Version publiée
 
-- Sélection de projets GitHub représentatifs
-- Archive complète des dépôts publics, régénérée pendant le build
-- Compétences, atouts, expérience, formation et liens de contact
-- Déploiement automatisé sur GitHub Pages via GitHub Actions
+La version actuellement servie par GitHub Pages est `index.html` : une page statique autonome, sans build obligatoire, avec une sélection de 15 dépôts à vraie valeur ajoutée.
 
-## Développement
+Critères de sélection :
 
-```bash
-npm install
-npm run dev
-```
+- projets applicatifs ou techniques réellement parlants ;
+- pas de miroirs, forks de cours, jailbreaks, exercices anciens ou dépôts de test ;
+- priorité aux projets full-stack, cloud, DevOps, API, front-end et système.
 
-## Vérification et build
+## Fichiers utiles
 
-```bash
-npm run check
-npm run build
-```
+- `index.html` — page publique actuelle ;
+- `github-pages-workflow.yml` — modèle de workflow GitHub Actions prêt à déplacer dans `.github/workflows/deploy.yml` dès que l’autorisation GitHub aura le scope `workflow` ;
+- `src/`, `scripts/`, `package.json` — première version React du portfolio, conservée pour une future évolution.
 
-`npm run build` régénère `src/data/projects.ts` depuis l’API publique GitHub, vérifie le contenu, compile TypeScript puis produit `dist/`.
+## Déploiement actuel
 
-## Déploiement
-
-Le workflow `.github/workflows/deploy.yml` publie `dist/` sur GitHub Pages à chaque push sur `main`.
+GitHub Pages sert actuellement le contenu statique à la racine du dépôt.
