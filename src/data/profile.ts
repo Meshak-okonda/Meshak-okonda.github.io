@@ -11,7 +11,7 @@ export const profile = {
     "Je conçois, déploie et administre des applications web utiles : interface, API, base de données, conteneurs, réseau et serveurs. Ma valeur est simple — un seul interlocuteur capable de faire passer un produit du code à l’infrastructure.",
   stats: [
     { value: '5+', label: 'années d’expérience' },
-    { value: '51', label: 'dépôts publics GitHub' },
+    { value: '51+', label: 'dépôts publics GitHub' },
     { value: '3', label: 'domaines : web, cloud, sysadmin' },
   ],
   featuredProjects: [
